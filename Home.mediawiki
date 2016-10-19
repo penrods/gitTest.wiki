@@ -1,0 +1,7 @@
+Welcome to the gitTest wiki!
+
+Right now I'm just testing wiki features.  Like linking to [[other page|other pages]]
+
+== Different headers ==
+
+=== And subheaders ===
